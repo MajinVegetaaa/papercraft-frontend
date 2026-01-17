@@ -19,7 +19,7 @@ export const useProducts = () => {
 
   useEffect(() => {
     axios
-      .get('https://papercraft-backend-production.up.railway.app/')
+      .get('https://papercraft-backend-production.up.railway.app')
       .then((res) => {
         setProducts(res.data);
         setLoading(false);
